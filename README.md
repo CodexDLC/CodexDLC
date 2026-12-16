@@ -15,7 +15,7 @@ A single zero-dependency Go binary that enforces role boundaries, minimal diffs,
 * **Role separation & warm-agent reuse**: `researcher`, `executor`, `specialist`, `expert`, and `reviewer` — lead stays read-only on source code while editing/moving `*.md` freely (except `AGENTS.md`/`SKILL.md`).
 * **Real-snapshot Stop-gate**: compares SHA-256 file snapshots instead of tool counters, ignoring no-ops and Markdown-only edits.
 * **Ponytail minimal-diff & dependency gate**: blocks unapproved new package installs (`pip`, `npm`, `go get`, etc.) until justified and approved via `/allow-deps`, and injects `[Diff Summary]` telemetry for `reviewer`.
-* **Runaway loop guardrails**: caps guarded swarm waves (`egm-*`) and per-prompt subagent spawns so agents don't burn weekly quotas in loops.
+* **Runaway loop guardrails**: caps per-prompt subagent spawns and optional guarded swarm waves so agents don't burn weekly quotas in loops.
 
 ---
 
