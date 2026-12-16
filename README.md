@@ -2,36 +2,45 @@
 
 # 👋 Hi there! I'm Mikhail Abasov
 
-**Full Stack Python Developer & Architect**
+**Full-Stack Developer & Architect · Python, Go, AI Agent Tooling**
 
-I specialize in designing and building scalable web applications, event-driven architectures, and automated systems. My passion lies in constructing clean, modular backend infrastructure, integrating AI capabilities, and connecting complex web ecosystems with Telegram bots.
-
----
-
-### 🔭 Current Focus: The Codex Ecosystem
-
-Right now, my primary dedication is developing the **[Codex Hub](https://codexdlc.github.io/codex-docs/)** — a shared, highly-modular Python stack designed to accelerate the development of robust, production-ready applications. It consists of multiple independent but synergistic libraries:
-
-* **`codex-core` & `codex-platform`**: The foundation — DTOs, settings, background workers, event streams, and Redis plumbing.
-* **`codex-django` & `codex-services`**: Runtime integrations and high-level business logic separation for scalable Django backends.
-* **`codex-ai`**: Provider-agnostic LLM abstractions and clean AI integration surfaces.
-* **`codex-bot`**: An advanced, Aiogram-based bot framework for seamless Telegram product automations.
-
-I believe in Clean Architecture, Dependency Injection, and building tools that make developer workflows seamless (like **`codex-django-cli`**).
+I design and build scalable web applications, event-driven architectures, automated systems, and mechanical guardrails for AI coding agents.
 
 ---
 
-### 💻 My Tech Stack
+### 🚀 Featured: [`codex-orchestrator`](https://github.com/CodexDLC/codex-orchestrator)
+
+A single zero-dependency Go binary that enforces role boundaries, minimal diffs, and quota-safe execution across OpenAI Codex Desktop, CLI, and IDE via native lifecycle hooks:
+
+* **Role separation & warm-agent reuse**: `researcher`, `executor`, `specialist`, `expert`, and `reviewer` — lead stays read-only on source code while editing/moving `*.md` freely (except `AGENTS.md`/`SKILL.md`).
+* **Real-snapshot Stop-gate**: compares SHA-256 file snapshots instead of tool counters, ignoring no-ops and Markdown-only edits.
+* **Ponytail minimal-diff & dependency gate**: blocks unapproved new package installs (`pip`, `npm`, `go get`, etc.) until justified and approved via `/allow-deps`, and injects `[Diff Summary]` telemetry for `reviewer`.
+* **Runaway loop guardrails**: caps guarded swarm waves (`egm-*`) and per-prompt subagent spawns so agents don't burn weekly quotas in loops.
+
+---
+
+### 🔭 The Codex Ecosystem ([Codex Hub](https://codexdlc.github.io/codex-docs/))
+
+A modular open-source Python stack designed for clean, production-ready applications:
+
+* **[`codex-core`](https://github.com/CodexDLC/codex-core) & [`codex-platform`](https://github.com/CodexDLC/codex-platform)**: The foundation — DTOs, settings, background workers, event streams, and Redis plumbing.
+* **[`codex-django`](https://github.com/CodexDLC/codex-django) & [`codex-services`](https://github.com/CodexDLC/codex-services)**: Runtime integrations and high-level business logic separation for scalable Django backends.
+* **[`codex-ai`](https://github.com/CodexDLC/codex-ai)**: Provider-agnostic LLM abstractions and clean AI integration surfaces.
+* **[`codex-bot`](https://github.com/CodexDLC/codex-bot)**: An advanced, Aiogram-based bot framework for Telegram product automations.
+* **[`codex-django-cli`](https://github.com/CodexDLC/codex-django-cli)**: Scaffolding and developer workflow automation.
+
+---
+
+### 💻 Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis,docker,githubactions,js,html,css,git&theme=dark" alt="My Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=go,python,django,fastapi,postgres,redis,docker,githubactions,js,html,css,git&theme=dark" alt="My Tech Stack" />
 </div>
 
-* **Backend:** Python (Django, FastAPI), SQL (PostgreSQL), NoSQL (Redis).
-* **Architecture & AI:** Event-driven systems, Clean Architecture, LLM integrations.
-* **Bots:** Aiogram 3.x, orchestrator-based architecture.
-* **DevOps:** Docker, Docker Compose, GitHub Actions (CI/CD), Nginx.
-* **Frontend:** HTMX for dynamic, low-JS interfaces.
+* **Languages & Backend:** Go, Python (Django, FastAPI), SQL (PostgreSQL), Redis.
+* **AI & Agent Tooling:** Codex lifecycle hooks, LLM abstractions, multi-agent orchestration.
+* **Architecture & Bots:** Clean Architecture, Event-driven systems, Aiogram 3.x.
+* **DevOps & Frontend:** Docker, Docker Compose, GitHub Actions (CI/CD), Nginx, HTMX.
 
 ---
 
