@@ -31,6 +31,12 @@ A modular open-source Python stack designed for clean, production-ready applicat
 
 ---
 
+### 🎮 Side Project
+
+In my spare time, I'm building and running a **live browser MMORPG** (private repository, running in production) powered by the Codex Python ecosystem.
+
+---
+
 ### 💻 Tech Stack
 
 <div align="center">
